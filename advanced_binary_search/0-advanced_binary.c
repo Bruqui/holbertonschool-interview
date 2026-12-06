@@ -41,7 +41,7 @@ static int binary_recursive(int *array, size_t low, size_t high, int value)
 	{
 		if (mid == low)
 			return (-1);
-		return (binary_recursive(array, low, mid - 1, value));
+		return (binary_recursive(array, low, mid, value));
 	}
 	if (mid == low || array[mid - 1] != value)
 		return ((int)mid);
